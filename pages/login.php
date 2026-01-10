@@ -1,7 +1,4 @@
-<<?php
-  include '../includes/header.inc.php';
-  include '../includes/navbar.inc.php';
-?>
+
 
     
 <form Class="col-md-8 col-lg-6 mx-auto">
@@ -26,6 +23,3 @@
 </form>
 
 
-<?php
-    include'../includes/footer.inc.php';
-?>

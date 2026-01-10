@@ -18,10 +18,11 @@
           </a>
           <ul class="dropdown-menu">
             <li><a class="dropdown-item" href="/webapp/g19bcy3c/pages/login.php">Login</a>
-        </li>
+          </li>
             <li><hr class="dropdown-divider">
          </li>
-            <li><a class="dropdown-item" href="/webapp/g19bcy3c/pages/register.php">Register</a></li>
+           <li><a class="dropdown-item" href="/webapp/g19bcy3c/pages/register.php">Register</a></li>
+
           </ul>
         </li>
         <li class="nav-item">
