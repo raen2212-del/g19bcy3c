@@ -17,11 +17,11 @@
             Auth
           </a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="/webapp/g19bcy3c/pages/login.php">Login</a>
+            <li><a class="dropdown-item" href="/webapp/g19bcy3c/?page=login">Login</a>
           </li>
             <li><hr class="dropdown-divider">
          </li>
-           <li><a class="dropdown-item" href="/webapp/g19bcy3c/pages/register.php">Register</a></li>
+           <li><a class="dropdown-item" href="/webapp/g19bcy3c/?page=register">Register</a></li>
 
           </ul>
         </li>

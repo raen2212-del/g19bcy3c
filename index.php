@@ -1,19 +1,23 @@
 <?php
-include 'includes/header.inc.php';
-include 'includes/navbar.inc.php';
+require_once './init/init.php';
+include './includes/header.inc.php';
+include './includes/navbar.inc.php';
 
-$avaible_page = ['login','register'];
+$available_page = ['login', 'register'];
 
-if(isset($_GET['page']) ) {
+if (isset($_GET['page'])) {
 
-$page = $_GET['page'];
-if (in_array($page , $avaible_page)) {
-  
+    $page = $_GET['page'];
 
-include './pages/' . $page .'.php';}
-}  else  {
-  echo'<h1> 404 page not found<h1>';
-}  
-include 'includes/footer.inc.php';
+    if (in_array($page, $available_page)) {
+        include './pages/' . $page . '.php';
+    } else {
+        include './pages/dashboard.php';
+    }
 
+} else {
+    include './pages/error404.php';
+}
+
+include './includes/footer.inc.php';
 ?>
